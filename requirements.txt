@@ -2,3 +2,6 @@ fastapi
 uvicorn[standard]
 pydantic-settings
 ruff
+sqlalchemy
+pwdlib[argon2]
+email-validator
